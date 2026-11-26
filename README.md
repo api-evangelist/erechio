@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Erechio provides a free REST API for validating German e‑invoices according to XRechnung and ZUGFeRD standards, using the official KoSIT rules. Users can upload invoices via the browser or API, receive detailed error explanations in German, and test up to 50 documents per month without payment. The service is hosted in Nürnberg, Germany, and offers a public endpoint at https://api.erechio.de.
+Erechio provides a free REST API for validating German e‑invoices according to XRechnung and ZUGFeRD standards, using the official KoSIT rules. Users can upload invoices via the browser or API, receive detailed error explanations in German, and test up to 50 documents per month without payment. The service is hosted in Nürnberg, Germany, and offers a public endpoint at https://api.erechio.de. An English quickstart is at https://erechio.de/en/api.html; the German docs are the full reference. The free test key (50 documents per month) is open to everyone; paid plans are for businesses based in Germany.
 
 **Areas:** German · e-invoice · validation · XRechnung · ZUGFeRD · KoSIT
 
@@ -72,8 +72,10 @@ Erechio provides a free REST API for validating German e‑invoices according to
 
 Everything profiled for Erechio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/erechio/](https://apis.io/providers/erechio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (4)
 
+- [Erechio Prüfen API](https://apis.io/apis/erechio/erechio-pr-fen-api/) — E-Rechnung prüfen
+- [Erechio Status API](https://apis.io/apis/erechio/erechio-status-api/) — Zustand des Dienstes
 - [Erechio Prüfen API](https://apis.io/apis/erechio/erechio-pr-fen-api/) — E-Rechnung prüfen
 - [Erechio Status API](https://apis.io/apis/erechio/erechio-status-api/) — Zustand des Dienstes
 
@@ -119,7 +121,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://erechio.de)
 - [Documentation](https://erechio.de/api/openapi.json)
-- [Getting started](https://erechio.de/api/einstieg.html)
+- [Getting started](https://erechio.de/en/api.html)
 - [Pricing](https://erechio.de/api/)
 - [Terms of service](https://erechio.de/agb.html)
 - [Privacy policy](https://erechio.de/datenschutz.html)
@@ -127,18 +129,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.3** — developing · rubric 0.27.0 · scored 2026-11-11
+**Kin Score 46.9** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 75.0 |
 | Contract quality | 63.2 |
 | Contract governance | 79.1 |
-| Operational transparency | 15.8 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 35.8** — agent-ready
+**Agent readiness 45.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,13 +149,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -165,7 +167,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/erechio/](https://apis.io/providers/erechio/).
 
